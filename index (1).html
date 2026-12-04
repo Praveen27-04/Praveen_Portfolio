@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Praveen Kumar - CSBS Student and Aspiring Developer">
+    <title>Praveen | Developer Portfolio</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">PRAVEEN<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section class="hero section" id="home">
+            <div class="hero-content reveal">
+                <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Praveen</span></h1>
+
+                <h2>I'm a <span id="typing">CSBS Student</span></h2>
+
+                <p class="hero-description">
+                    I am a Computer Science and Business Systems student
+                    passionate about programming, technology and building
+                    creative digital solutions. I enjoy learning new
+                    technologies and turning ideas into practical projects.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View Projects</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/praveen_2704" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/praveen-kumar-085050386/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="image-glow">
+                    <img
+                        src="images/profile.jpg"
+                        alt="Praveen profile photo"
+                        id="profileImage"
+                    >
+                    <div class="photo-fallback" id="photoFallback">P</div>
+                </div>
+                <p class="image-caption">💻 Developer in Progress</p>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+            <p class="tag">GET TO KNOW ME</p>
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-card reveal">
+                <h3>Building my future through technology.</h3>
+
+                <p>
+                    I am Praveen Kumar, a B.Tech student pursuing Computer
+                    Science and Business Systems at Knowledge Institute
+                    of Technology. I have an interest in software development,
+                    programming and modern web technologies. I believe in
+                    continuous learning and improving my technical skills
+                    through practical projects.
+                </p>
+
+                <div class="personal-details">
+                    <p><strong>Name:</strong> Praveen Kumar</p>
+                    <p><strong>Degree:</strong> B.Tech CSBS</p>
+                    <p><strong>College:</strong> KIOT</p>
+                    <p><strong>Interest:</strong> Software Development</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <p class="tag">WHAT I KNOW</p>
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python</h3>
+                    <p>Intermediate</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">C</div>
+                    <h3>C Programming</h3>
+                    <p>Intermediate</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">C++</div>
+                    <h3>C++</h3>
+                    <p>Intermediate</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML & CSS</h3>
+                    <p>Beginner</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">📊</div>
+                    <h3>Tableau</h3>
+                    <p>Basic</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">⚡</div>
+                    <h3>IoT</h3>
+                    <p>Basics</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <p class="tag">MY WORK</p>
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-number">01</div>
+                    <h3>Smart School Finder</h3>
+                    <p>
+                        A platform concept designed to help students discover
+                        and compare schools using useful information.
+                    </p>
+                    <div class="project-tech">
+                        <span>Web Development</span>
+                        <span>Database</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">02</div>
+                    <h3>Laser Security System</h3>
+                    <p>
+                        An IoT-based security project using NodeMCU ESP8266
+                        and Adafruit IO.
+                    </p>
+                    <div class="project-tech">
+                        <span>IoT</span>
+                        <span>NodeMCU</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+            <p class="tag">MY ACADEMIC JOURNEY</p>
+            <h2 class="section-title">My <span>Education</span></h2>
+
+            <div class="education-card reveal">
+                <div class="timeline-dot"></div>
+                <p class="year">Currently Pursuing</p>
+                <h3>Bachelor of Technology</h3>
+                <p>Computer Science and Business Systems</p>
+                <p>Knowledge Institute of Technology (KIOT)</p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <p class="tag">LET'S CONNECT</p>
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <div class="contact-card reveal">
+                <h3>Have an idea or opportunity?</h3>
+                <p>Feel free to connect with me through my profiles.</p>
+
+                <a class="btn primary-btn"
+                   href="mailto:praveen@example.com">
+                    Send Email
+                </a>
+
+                <div class="social-links">
+                    <a href="https://github.com/praveen_2704" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/praveen-kumar-085050386/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Designed & Built by <span>Praveen</span></p>
+        <p>© <span id="year"></span> All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+</body>
+</html>
